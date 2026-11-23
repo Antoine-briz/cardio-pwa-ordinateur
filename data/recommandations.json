@@ -12,20 +12,20 @@
       {
         "date": "2025",
         "titre": "Prise en charge du sepsis du nouveau-né, de l’enfant et de l’adulte – HAS 2025",
-        "description": "Recommandations pour la gestion du sepsis chez les nouveaux-nés, enfants et adultes.",
+        "description": "Cette recommandation traite de la gestion du sepsis chez les nouveau-nés, enfants, et adultes.",
         "lien": "https://sfar.org/prise-en-charge-du-sepsis-du-nouveau-ne-de-lenfant-et-de-ladulte-has-2025/"
       },
       {
         "date": "2024",
         "titre": "Recommandations de bonne pratique relatives aux démarches anticipées en vue de don d’organes et de tissus",
-        "description": "Guidelines concernant les démarches anticipées pour le don d'organes et de tissus.",
+        "description": "Cette recommandation concerne les démarches anticipées liées au don d'organes et de tissus.",
         "lien": "https://sfar.org/wp-content/uploads/2024/10/RBP-deimarches-anticipeies_12_10_24.pdf"
       },
       {
         "date": "À vérifier",
-        "titre": "Prise en charge neurochirurgicales des traumatismes cranio-encéphaliques de l’adulte et de l’enfant à la phase initiale",
-        "description": "Directives pour la prise en charge initiale des traumatismes crâniens chez les adultes et les enfants.",
-        "lien": "https://sfar.org/prise-en-charge-neurochirurgicales-des-traumatismes-cranio-encephaliques-de-ladulte-et-de-lenfant-a-la-phase-initiale/"
+        "titre": "Prise en charge anesthésique péri procédurale d’une revascularisation cérébrale par thrombectomie",
+        "description": "Cette recommandation traite de l'anesthésie pour la revascularisation cérébrale par thrombectomie.",
+        "lien": "https://sfar.org/prise-en-charge-anesthesique-peri-procedurale-dune-revascularisation-cerebrale-par-thrombectomie/"
       }
     ]
   },
@@ -42,19 +42,19 @@
       {
         "date": "2024",
         "titre": "Conférence de consensus SRLF (2024) - Épuration Extra-Rénale en Réanimation",
-        "description": "Discussion sur les meilleures pratiques et recommandations concernant l'épuration extra-rénale en réanimation.",
+        "description": "Cette recommandation traite des pratiques d'épuration extra-rénale en milieu de réanimation.",
         "lien": "https://www.srlf.org/article/conference-consensus-srlf-2024-epuration-extra-renale-reanimation"
       },
       {
         "date": "2023",
         "titre": "Conférence de consensus SRLF (2023) - L'oxygénothérapie",
-        "description": "Élaboration de recommandations sur l'utilisation de l'oxygénothérapie en réanimation.",
+        "description": "Cette recommandation aborde les principes et pratiques de l'oxygénothérapie en réanimation.",
         "lien": "https://www.srlf.org/article/conference-consensus-srlf-2023-loxygenotherapie"
       },
       {
         "date": "À vérifier",
         "titre": "Encéphalopathie aiguë en réanimation : un consensus d’experts pour améliorer la prise en charge",
-        "description": "Consensus d'experts visant à optimiser la prise en charge des encéphalopathies aiguës en milieu de réanimation.",
+        "description": "Cette recommandation vise à optimiser la prise en charge des patients présentant une encéphalopathie aiguë en réanimation.",
         "lien": "https://www.srlf.org/article/encephalopathie-aigue-reanimation-consensus-dexperts-ameliorer-prise-charge"
       }
     ]
@@ -72,19 +72,19 @@
       {
         "date": "2025",
         "titre": "Pneumonies communautaires: recommandations SPILF/SPLF",
-        "description": "Ces recommandations portent sur la prise en charge des pneumonies communautaires et visent à établir des lignes directrices pour le diagnostic et le traitement.",
+        "description": "Ces recommandations traitent de la prise en charge des pneumonies communautaires pour améliorer le diagnostic et le traitement.",
         "lien": "https://www.infectiologie.com/UserFiles/File/spilf/recos/spilf-groupe-reco-pac-2025.pptx"
       },
       {
         "date": "2022",
         "titre": "traitement des BMR (position Statement / reco ESCMID et IDSA) 2022",
-        "description": "Ce document propose des recommandations pour le traitement des bactéries multirésistantes, en se basant sur les consensus d'experts.",
+        "description": "Ce document présente les recommandations pour le traitement des bactéries multi-résistantes, alignées avec les recommandations de l'ESCMID et de l'IDSA.",
         "lien": "https://www.infectiologie.com/UserFiles/File/spilf/recos/mdr-bgn-spilf-2022-final.pptx"
       },
       {
         "date": "2017",
         "titre": "Méningites 2017",
-        "description": "Ces recommandations fournissent des informations sur le diagnostic et la gestion des méningites chez les patients adultes et pédiatriques.",
+        "description": "Les recommandations fournissent un cadre pour le diagnostic et le traitement des méningites selon les dernières données scientifiques.",
         "lien": "https://www.infectiologie.com/UserFiles/File/spilf/recos/spilf-comite-referentiel-meningites-2018.pptx"
       }
     ]
@@ -102,20 +102,20 @@
       {
         "date": "À vérifier",
         "titre": "Heart Failure",
-        "description": "Lignes directrices sur la prise en charge de l'insuffisance cardiaque.",
+        "description": "Directives sur la gestion de l'insuffisance cardiaque.",
         "lien": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/heart-failure/"
       },
       {
         "date": "À vérifier",
         "titre": "Cardiac Rehabilitation",
-        "description": "Recommandations sur la réhabilitation cardiaque après des événements cardiovasculaires.",
+        "description": "Recommandations pour la réhabilitation cardiaque des patients.",
         "lien": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/cardiac-rehabilitation/"
       },
       {
         "date": "À vérifier",
-        "titre": "CVD & Chronic Kidney Disease",
-        "description": "Guide sur la prise en charge des maladies cardiovasculaires associées à des maladies rénales chroniques.",
-        "lien": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/cvd-chronic-kidney-disease/"
+        "titre": "5th Universal Definition of Myocardial Infarction",
+        "description": "Définitions universelles actualisées du infarctus du myocarde.",
+        "lien": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/universal-definition-myocardial-infarction/"
       }
     ]
   },
@@ -131,20 +131,20 @@
     "documents": [
       {
         "date": "2024",
-        "titre": "2024 EACTS/EACTAIC Guidelines on cardiopulmonary bypass in adult cardiac surgery",
-        "description": "Lignes directrices pour l'utilisation de la circulation extracorporelle chez les patients adultes subissant une chirurgie cardiaque.",
+        "titre": "2024 EACTS/EACTAIC/EBCP Guidelines on cardiopulmonary bypass in adult cardiac surgery",
+        "description": "Ces directives portent sur l'utilisation de la circulation extracorporelle lors de la chirurgie cardiaque adulte.",
         "lien": "https://www.eacts.org/clinical-practice-guideline/2024-eacts-eactaic-ebcp-guidelines-on-cardiopulmonary-bypass-in-adult-cardiac-surgery/"
       },
       {
         "date": "2024",
         "titre": "2024 EACTS/EACTAIC Guidelines on patient blood management in adult cardiac surgery in collaboration with EBCP",
-        "description": "Lignes directrices sur la gestion du sang chez les patients adultes en chirurgie cardiaque.",
+        "description": "Ceci souligne l'importance de la gestion des transfusions sanguines en chirurgie cardiaque adulte.",
         "lien": "https://www.eacts.org/clinical-practice-guideline/2024-eacts-eactaic-guidelines-on-patient-blood-management-in-adult-cardiac-surgery-in-collaboration-with-ebcp/"
       },
       {
         "date": "2024",
         "titre": "2024 EACTS Guidelines on perioperative medication in adult cardiac surgery",
-        "description": "Recommandations pour l'utilisation des médicaments en période périopératoire lors de la chirurgie cardiaque chez les adultes.",
+        "description": "Ces directives abordent l'utilisation des médicaments periopératoires en chirurgie cardiaque adulte.",
         "lien": "https://www.eacts.org/clinical-practice-guideline/2024-eacts-guidelines-on-perioperative-medication-in-adult-cardiac-surgery/"
       }
     ]
